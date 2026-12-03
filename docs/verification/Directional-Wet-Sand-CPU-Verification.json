@@ -1,0 +1,256 @@
+{
+  "fixedState": {
+    "time": 95.916666666665,
+    "atlas": "f9db1ddcb9646023116826a54b325733e66c14cab54de9a9c98a130086736565",
+    "rasterSource": "corrected medium CPU llvmpipe geometry AOV mode 14 (land ownership)",
+    "sky": "original blue half-float HDR texture unedited",
+    "hdrSHA": "3c37c73719f93f08926901f193614065ba8ee3bb906feed13b55e242610df48d"
+  },
+  "profile": "Voss Fig 11 658nm peak shape stress test, not Nolet beach measured BRDF",
+  "sources": {
+    "wetAngularDemonstration": "https://doi.org/10.1364/AO.39.006197",
+    "noletFixedGeometry": "https://doi.org/10.1371/journal.pone.0112151.g004",
+    "smith": "https://jcgt.org/published/0003/02/03/"
+  },
+  "NoletAnchoredGeometry": {
+    "illuminationZenithDeg": 30,
+    "viewZenithDeg": 0,
+    "use": "BCRF proxy, not hemispheric"
+  },
+  "fitInputs": {
+    "VossWet658nmThetaI": 65,
+    "VossPeakReflectanceFactor": 1.6,
+    "VossApproxNadirReflectanceFactorFromContour": 0.18
+  },
+  "cases": {
+    "0.2": {
+      "label": "assumed max coating area sensitivity, not measured",
+      "GGXAlphaFittedFromVossPeakForThisAssumedCoverage": 0.1286515526759884,
+      "reffExcessAt65Matched": 1.419999999999486,
+      "NoletReferenceCalibrationREFFMaximumError": 2.7755575615628914e-17,
+      "ReciprocityMaxAbsoluteUnitInvSrDifference": 6.927791673660977e-14,
+      "hemisphericEnergyCeilingAcrossReferenceMoistureAndIncidence": 0.31400000000000006,
+      "specDHRMaximum": 0.26198240845418036,
+      "maxBoundExistingMicro": 1.12,
+      "actualDryNoChange": true,
+      "compare": {
+        "damp": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 21.48064029294234,
+            "median": 37.10306331045811,
+            "p95": 40.77853012548006,
+            "max": 46.66209554896131
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": 0.022130966685465214,
+            "median": 0.4923878696558859,
+            "p95": 1.726062320393614,
+            "max": 3.4059099101021006
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 1.0227591382087364,
+            "median": 5.690734753437399,
+            "p95": 8.895170262633927,
+            "max": 10.424106722794413
+          }
+        },
+        "dry": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 9.420708961393602,
+            "median": 28.627151882719286,
+            "p95": 47.005038866706954,
+            "max": 57.17842925073379
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        },
+        "nearSaturated": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 22.266194628882324,
+            "median": 35.00150829584652,
+            "p95": 44.29179120341082,
+            "max": 46.44165872495427
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": 0.08171372801002219,
+            "median": 0.686243430844391,
+            "p95": 3.9752511705687996,
+            "max": 5.705798757285607
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 9.08740490099364,
+            "median": 12.088037027936739,
+            "p95": 16.57815898943978,
+            "max": 20.756664516816635
+          }
+        }
+      }
+    },
+    "0.5": {
+      "label": "assumed max coating area sensitivity, not measured",
+      "GGXAlphaFittedFromVossPeakForThisAssumedCoverage": 0.19858759291784397,
+      "reffExcessAt65Matched": 1.4199999999999335,
+      "NoletReferenceCalibrationREFFMaximumError": 2.7755575615628914e-17,
+      "ReciprocityMaxAbsoluteUnitInvSrDifference": 6.750155989720952e-14,
+      "hemisphericEnergyCeilingAcrossReferenceMoistureAndIncidence": 0.31400000000000006,
+      "specDHRMaximum": 0.21779987817283364,
+      "maxBoundExistingMicro": 1.12,
+      "actualDryNoChange": true,
+      "compare": {
+        "damp": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 21.48064029294234,
+            "median": 37.10306331045811,
+            "p95": 40.77853012548006,
+            "max": 46.66209554896131
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": -1.2159935864673843,
+            "median": 0.34105716448604717,
+            "p95": 2.2202233596613605,
+            "max": 4.894243608186888
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 1.7318946238685506,
+            "median": 9.619793483929573,
+            "p95": 15.059163139231531,
+            "max": 17.716864672714383
+          }
+        },
+        "dry": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 9.420708961393602,
+            "median": 28.627151882719286,
+            "p95": 47.005038866706954,
+            "max": 57.17842925073379
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        },
+        "nearSaturated": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 22.266194628882324,
+            "median": 35.00150829584652,
+            "p95": 44.29179120341082,
+            "max": 46.44165872495427
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": -2.4321780271527254,
+            "median": -0.599419215696273,
+            "p95": 5.560874619595514,
+            "max": 8.184244879776648
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 15.35847601391589,
+            "median": 20.481828290379354,
+            "p95": 28.063084740526083,
+            "max": 35.139923344877765
+          }
+        }
+      }
+    },
+    "1.0": {
+      "label": "assumed max coating area sensitivity, not measured",
+      "GGXAlphaFittedFromVossPeakForThisAssumedCoverage": 0.2716720765409424,
+      "reffExcessAt65Matched": 1.4199999999993491,
+      "NoletReferenceCalibrationREFFMaximumError": 2.7755575615628914e-17,
+      "ReciprocityMaxAbsoluteUnitInvSrDifference": 5.595524044110789e-14,
+      "hemisphericEnergyCeilingAcrossReferenceMoistureAndIncidence": 0.3170216811352209,
+      "specDHRMaximum": 0.17546533372739737,
+      "maxBoundExistingMicro": 1.12,
+      "actualDryNoChange": true,
+      "compare": {
+        "damp": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 21.48064029294234,
+            "median": 37.10306331045811,
+            "p95": 40.77853012548006,
+            "max": 46.66209554896131
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": -3.1245136749454483,
+            "median": 0.1778982556901676,
+            "p95": 2.180012698409468,
+            "max": 5.8732609410417025
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 2.382718142061113,
+            "median": 13.21887222483763,
+            "p95": 20.714069846912988,
+            "max": 24.43811903326596
+          }
+        },
+        "dry": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 9.420708961393602,
+            "median": 28.627151882719286,
+            "p95": 47.005038866706954,
+            "max": 57.17842925073379
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          }
+        },
+        "nearSaturated": {
+          "count": 220,
+          "reflectionPixelFixedViewZenithDeg": {
+            "p05": 22.266194628882324,
+            "median": 35.00150829584652,
+            "p95": 44.29179120341082,
+            "max": 46.44165872495427
+          },
+          "actualViewLuminanceDeltaPct": {
+            "p05": -6.265239932904061,
+            "median": -2.4071581894669123,
+            "p95": 6.751139353218808,
+            "max": 9.79319593685366
+          },
+          "sunMirrorDirectionLuminanceDeltaPct": {
+            "p05": 21.100828769400707,
+            "median": 28.193565117561583,
+            "p95": 38.68160099968186,
+            "max": 48.36258707332502
+          }
+        }
+      }
+    }
+  },
+  "notes": "Three assumed coverages fit the same single peak; no unique roughness or moisture-to-coverage determination. Applies only to exposed direct land analytic fixture, energy checks numerical, no original shader/geometry/water edits or render. Comparison uses the same actual integrated sky for baseline and candidate with no brightness fit."
+}

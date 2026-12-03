@@ -1,0 +1,90 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "node": "v24.22.3",
+  "rows": [
+    {
+      "warmup": true,
+      "baseGeometryMillis": 5.987342999999996,
+      "refineWithTopologyVerificationMillis": 558.337587,
+      "basePositionPlusIndices": 2310252,
+      "refinedPositionPlusIndices": 5583852,
+      "baselineTriangles": 128000,
+      "refinedBaselineTriangles": 20036,
+      "retainedOriginalTriangles": 107964,
+      "finalTriangles": 309818,
+      "addedVertices": 90982,
+      "polarBoundary": 196,
+      "openNew": 0
+    },
+    {
+      "warmup": false,
+      "baseGeometryMillis": 4.523131000000035,
+      "refineWithTopologyVerificationMillis": 397.7762119999999,
+      "basePositionPlusIndices": 2310252,
+      "refinedPositionPlusIndices": 5583852,
+      "baselineTriangles": 128000,
+      "refinedBaselineTriangles": 20036,
+      "retainedOriginalTriangles": 107964,
+      "finalTriangles": 309818,
+      "addedVertices": 90982,
+      "polarBoundary": 196,
+      "openNew": 0
+    },
+    {
+      "warmup": false,
+      "baseGeometryMillis": 9.121883000000025,
+      "refineWithTopologyVerificationMillis": 242.58783500000004,
+      "basePositionPlusIndices": 2310252,
+      "refinedPositionPlusIndices": 5583852,
+      "baselineTriangles": 128000,
+      "refinedBaselineTriangles": 20036,
+      "retainedOriginalTriangles": 107964,
+      "finalTriangles": 309818,
+      "addedVertices": 90982,
+      "polarBoundary": 196,
+      "openNew": 0
+    },
+    {
+      "warmup": false,
+      "baseGeometryMillis": 3.4223340000000917,
+      "refineWithTopologyVerificationMillis": 212.44553999999994,
+      "basePositionPlusIndices": 2310252,
+      "refinedPositionPlusIndices": 5583852,
+      "baselineTriangles": 128000,
+      "refinedBaselineTriangles": 20036,
+      "retainedOriginalTriangles": 107964,
+      "finalTriangles": 309818,
+      "addedVertices": 90982,
+      "polarBoundary": 196,
+      "openNew": 0
+    },
+    {
+      "warmup": false,
+      "baseGeometryMillis": 1.7780589999999847,
+      "refineWithTopologyVerificationMillis": 223.01705900000002,
+      "basePositionPlusIndices": 2310252,
+      "refinedPositionPlusIndices": 5583852,
+      "baselineTriangles": 128000,
+      "refinedBaselineTriangles": 20036,
+      "retainedOriginalTriangles": 107964,
+      "finalTriangles": 309818,
+      "addedVertices": 90982,
+      "polarBoundary": 196,
+      "openNew": 0
+    },
+    {
+      "warmup": false,
+      "baseGeometryMillis": 1.5283570000001419,
+      "refineWithTopologyVerificationMillis": 206.99372099999982,
+      "basePositionPlusIndices": 2310252,
+      "refinedPositionPlusIndices": 5583852,
+      "baselineTriangles": 128000,
+      "refinedBaselineTriangles": 20036,
+      "retainedOriginalTriangles": 107964,
+      "finalTriangles": 309818,
+      "addedVertices": 90982,
+      "polarBoundary": 196,
+      "openNew": 0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "triangles": 207578,
+  "deepN": 441590,
+  "deepDifferent": 0,
+  "falseDry": 327,
+  "surroundedLand": 73,
+  "positiveFilmTemporalDropoutEvents": 8,
+  "AOVMillisMedian": 49.70617200160632,
+  "AOVMillisP90": 53.54213050304679
+}

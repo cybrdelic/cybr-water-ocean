@@ -1,0 +1,656 @@
+{
+  "source_seconds": [
+    77.24999999999932,
+    95.91666666666492
+  ],
+  "sourceCadenceSec": 0.6666666666666666,
+  "playbackFPS": 6,
+  "sourceTimeSpeed": 4,
+  "allFrames": [
+    {
+      "t": 77.24999999999932,
+      "atlasSHA": "eb5dbd74f40aa2b48ae1458cac7f8def91cb90cdbd485370f5a68c0293e95baf",
+      "wetBankM2": 3070.5,
+      "categorical": {
+        "base": {
+          "falseDry": 8,
+          "surroundedLand": 0,
+          "aovSHA": "fc28d96adde433cf830db19a4d3f5e9dab64c52e58c7a60cc35d18f8037eaf51"
+        },
+        "medium": {
+          "falseDry": 2,
+          "surroundedLand": 1,
+          "aovSHA": "3fc5310004d8e4e9df1b93c2a9cfc303b1bc399a126e4291d78e344144c4de61"
+        }
+      },
+      "renderMs": {
+        "base": 225.3584820064134,
+        "medium": 159.38034999999218
+      }
+    },
+    {
+      "t": 77.91666666666595,
+      "atlasSHA": "4a23cb6ef87a6e234ab8bcbc7b56c36810e31c4dc0cd4114b4d3c18d1425f93f",
+      "wetBankM2": 3210.75,
+      "categorical": {
+        "base": {
+          "falseDry": 6,
+          "surroundedLand": 1,
+          "aovSHA": "130276e5ff3d2c5e0a03cc064388f602dd4840815c0a03e2f801a64ce7c64a9b"
+        },
+        "medium": {
+          "falseDry": 9,
+          "surroundedLand": 4,
+          "aovSHA": "35205bc87974faabff449a7de892a685021870e30299dab96e5475c857ce5cc2"
+        }
+      },
+      "renderMs": {
+        "base": 30.029367000679485,
+        "medium": 55.70928299857769
+      }
+    },
+    {
+      "t": 78.58333333333258,
+      "atlasSHA": "3262c6bc3d9e5094d2ff26cb4c0229d520e19992ec9ab4badab8af59fa5fdfbb",
+      "wetBankM2": 3328,
+      "categorical": {
+        "base": {
+          "falseDry": 2,
+          "surroundedLand": 1,
+          "aovSHA": "e57833e7d42c0f7a88a05b385876872c1cd89d4fcc3780de03d04e749925d409"
+        },
+        "medium": {
+          "falseDry": 7,
+          "surroundedLand": 5,
+          "aovSHA": "705a65c1490d32aec60d89604fe85c8f55f1723541f25b3ed0a640f84e67a598"
+        }
+      },
+      "renderMs": {
+        "base": 34.86847600288456,
+        "medium": 53.85672699776478
+      }
+    },
+    {
+      "t": 79.2499999999992,
+      "atlasSHA": "98774f85cc10a4b3303b25701785ce449ff1020dde28ab1ba99eb439dd8fd1a1",
+      "wetBankM2": 3429.25,
+      "categorical": {
+        "base": {
+          "falseDry": 3,
+          "surroundedLand": 1,
+          "aovSHA": "b49ec00f2a4efa26259523d340d5c3b11e5febf9be52f3ad03bfdb786b7d0b99"
+        },
+        "medium": {
+          "falseDry": 10,
+          "surroundedLand": 5,
+          "aovSHA": "eca22183d2a940d28f9d4c6873d41926bf9c61aec60c2fb83a62f8721dabda03"
+        }
+      },
+      "renderMs": {
+        "base": 33.83739200216951,
+        "medium": 52.71503300173208
+      }
+    },
+    {
+      "t": 79.91666666666583,
+      "atlasSHA": "9fc7d097c4a3849eb5f43c26d3b489cf281bbb5b01f9c5fc05c7bff5b104aab5",
+      "wetBankM2": 3507,
+      "categorical": {
+        "base": {
+          "falseDry": 7,
+          "surroundedLand": 2,
+          "aovSHA": "76641827ff8ddc9f12e9fdd0e20e039f4d27832e8614914420320e1620ccaeb1"
+        },
+        "medium": {
+          "falseDry": 12,
+          "surroundedLand": 3,
+          "aovSHA": "013c5e66c48e8572ef77f9458596bbe4ed716d388320ef8df80665d5b7f99fbf"
+        }
+      },
+      "renderMs": {
+        "base": 30.28154300409369,
+        "medium": 51.37801499950001
+      }
+    },
+    {
+      "t": 80.58333333333246,
+      "atlasSHA": "cdad3d1424d353820c8fff81b0d74c5003988d86af20d029767d9f1741032ab9",
+      "wetBankM2": 3569.75,
+      "categorical": {
+        "base": {
+          "falseDry": 8,
+          "surroundedLand": 0,
+          "aovSHA": "500e7653a34152fbdc0fb418c23dd309da0a7295642e879eafbf2f093644a235"
+        },
+        "medium": {
+          "falseDry": 7,
+          "surroundedLand": 1,
+          "aovSHA": "1af744d34c0bce7d2d489f8fd4575cdc17a3ee601b9c15b911b392df71a5a86d"
+        }
+      },
+      "renderMs": {
+        "base": 31.9681050023064,
+        "medium": 51.96621499635512
+      }
+    },
+    {
+      "t": 81.24999999999909,
+      "atlasSHA": "0cba166c321419ddf9cb3ac5050259ea9d4339fc07d9ac46588407c7c08f9495",
+      "wetBankM2": 3617.75,
+      "categorical": {
+        "base": {
+          "falseDry": 19,
+          "surroundedLand": 1,
+          "aovSHA": "ecec1b0c3d20599948dbbb64fae76b16965dbfd35c5389b4436d1e7a6c02a723"
+        },
+        "medium": {
+          "falseDry": 8,
+          "surroundedLand": 1,
+          "aovSHA": "e58097bd1c927b7b3af0216197f5a5374edd53770d786900c198adef26b39af2"
+        }
+      },
+      "renderMs": {
+        "base": 30.052119996980764,
+        "medium": 52.40761599998223
+      }
+    },
+    {
+      "t": 81.91666666666572,
+      "atlasSHA": "7e2819f8ffbb6d72aec46808bcbb5719787b601d0de7914db8169241cb9126a1",
+      "wetBankM2": 3654.5,
+      "categorical": {
+        "base": {
+          "falseDry": 18,
+          "surroundedLand": 0,
+          "aovSHA": "b8606757ca70f4c4b5a83422a0413440db3ff83762a152a2e122ed95f5261450"
+        },
+        "medium": {
+          "falseDry": 8,
+          "surroundedLand": 1,
+          "aovSHA": "c672a1f7abf833f0f8e19c747f79d865f9dc3edc9500e39394da27dc49fda19b"
+        }
+      },
+      "renderMs": {
+        "base": 31.931258003169205,
+        "medium": 53.58601400075713
+      }
+    },
+    {
+      "t": 82.58333333333235,
+      "atlasSHA": "11a950dde737d12cf2f4fb92ddd85c1ec2ffbb37f534fc6d2ebebde755c16e44",
+      "wetBankM2": 3682.25,
+      "categorical": {
+        "base": {
+          "falseDry": 8,
+          "surroundedLand": 0,
+          "aovSHA": "5ae8616cd84b791881d8867a0d0db0e377b0e0b3bfa17350b648e8f96f1886d1"
+        },
+        "medium": {
+          "falseDry": 8,
+          "surroundedLand": 0,
+          "aovSHA": "8126869295c1b0c047702c8d0d6b664150a8b24f720a175700921721347a8ace"
+        }
+      },
+      "renderMs": {
+        "base": 32.90688299603062,
+        "medium": 53.90418600291014
+      }
+    },
+    {
+      "t": 83.24999999999898,
+      "atlasSHA": "ebc263dc46e277d395c17a3e1fa92fcbbc5f13f99e35c5fb42f5256c0ad86823",
+      "wetBankM2": 3706.75,
+      "categorical": {
+        "base": {
+          "falseDry": 14,
+          "surroundedLand": 0,
+          "aovSHA": "9baf033c4e5f62cd6d72d9f10832fc220df778b6187f04244389754f1c3dda1b"
+        },
+        "medium": {
+          "falseDry": 4,
+          "surroundedLand": 1,
+          "aovSHA": "94fe8ffda9a9a108c2d611d24d64046765c8101f092a5de8cd075b1db0cca31b"
+        }
+      },
+      "renderMs": {
+        "base": 29.826223995769396,
+        "medium": 61.570812002173625
+      }
+    },
+    {
+      "t": 83.9166666666656,
+      "atlasSHA": "07167c07a844e16a49677e5591de89c2765980989f4a0dbe3b7f4dbcd50789ad",
+      "wetBankM2": 3744.5,
+      "categorical": {
+        "base": {
+          "falseDry": 18,
+          "surroundedLand": 3,
+          "aovSHA": "2b7fa1bd5f25c6bff7c94488d88dae5a60d2215824313f67b75a4e65b3aa8567"
+        },
+        "medium": {
+          "falseDry": 3,
+          "surroundedLand": 0,
+          "aovSHA": "5fcd904e7093f8257d846c843944ae8f418985174a1a81143e9243f7db6b7dc2"
+        }
+      },
+      "renderMs": {
+        "base": 30.4369469959056,
+        "medium": 66.26617700385395
+      }
+    },
+    {
+      "t": 84.58333333333223,
+      "atlasSHA": "4ebc2833651f812730a76fedf08b25547a649af7af32027bfefddd7fc8f5e716",
+      "wetBankM2": 3778,
+      "categorical": {
+        "base": {
+          "falseDry": 25,
+          "surroundedLand": 5,
+          "aovSHA": "eaa8029cb23f72dc00af34edf0ee89eb99f286193b96ab591b88f72217bc9415"
+        },
+        "medium": {
+          "falseDry": 2,
+          "surroundedLand": 0,
+          "aovSHA": "978b348a93d540aad9fc92f90dcda2b07838171ea066f4b12173d1a3b50349fa"
+        }
+      },
+      "renderMs": {
+        "base": 33.766804001061246,
+        "medium": 71.00584300496848
+      }
+    },
+    {
+      "t": 85.24999999999886,
+      "atlasSHA": "0f9c48ae28971e7a2e42bfb426b56c5cfd7053231265b3cd62f4676274ee6c75",
+      "wetBankM2": 3807,
+      "categorical": {
+        "base": {
+          "falseDry": 21,
+          "surroundedLand": 3,
+          "aovSHA": "8e1d6801ad717256e87de9a40f7b07b3e1835e1fe9e41041b6f8e9afa4aaa69a"
+        },
+        "medium": {
+          "falseDry": 4,
+          "surroundedLand": 0,
+          "aovSHA": "8559b996ad34b82008608504edcd5093e93b5d4c37e680c7baa8ca331835c239"
+        }
+      },
+      "renderMs": {
+        "base": 29.860438000469003,
+        "medium": 67.95789500029059
+      }
+    },
+    {
+      "t": 85.91666666666549,
+      "atlasSHA": "c177f77aa1e49ccaf7091f670d377c518bf1938cdeedc5f1c5a06b9969d929c0",
+      "wetBankM2": 3825.75,
+      "categorical": {
+        "base": {
+          "falseDry": 28,
+          "surroundedLand": 2,
+          "aovSHA": "9d7ac2f3485e3dd2e546060c65dfb85623440c32863d0962b28de63a9cd0acbc"
+        },
+        "medium": {
+          "falseDry": 6,
+          "surroundedLand": 0,
+          "aovSHA": "e280c9b974ba89c74fb41b4257bc44b52fb2cb37b70085312947a236d258c1c4"
+        }
+      },
+      "renderMs": {
+        "base": 32.31173800304532,
+        "medium": 79.68896999955177
+      }
+    },
+    {
+      "t": 86.58333333333212,
+      "atlasSHA": "2a15c79a4e80d2b53b023e74245cd2f17c2d714d8d0781fa1ff6f1632a8a28a5",
+      "wetBankM2": 3832.5,
+      "categorical": {
+        "base": {
+          "falseDry": 25,
+          "surroundedLand": 1,
+          "aovSHA": "bea07a73aa83bcdb3a05a291f333120629bb2c01f0b0f327b12d7269f9fe8bdd"
+        },
+        "medium": {
+          "falseDry": 5,
+          "surroundedLand": 1,
+          "aovSHA": "9bc3e3f9f5ded2c51f06585b3568827a8c0620b91d42a81fcebc977a6976de6a"
+        }
+      },
+      "renderMs": {
+        "base": 30.985115001385566,
+        "medium": 67.01063299988164
+      }
+    },
+    {
+      "t": 87.24999999999875,
+      "atlasSHA": "38e39a7194d3f1e3d9879ffb9c99cdaa0afd307af35a7e1f89de90539f9cb9a1",
+      "wetBankM2": 3836.5,
+      "categorical": {
+        "base": {
+          "falseDry": 22,
+          "surroundedLand": 1,
+          "aovSHA": "bfcd351487edf61f0bfe7f5e0f1caf7849efaac7cb6af6cb7b21889ec630840d"
+        },
+        "medium": {
+          "falseDry": 7,
+          "surroundedLand": 1,
+          "aovSHA": "1069480fa88e226d883ffee9bac92b80628599710a0f18445ffffbb16972ca1b"
+        }
+      },
+      "renderMs": {
+        "base": 34.084104001522064,
+        "medium": 59.110460002557375
+      }
+    },
+    {
+      "t": 87.91666666666538,
+      "atlasSHA": "4c3280b5bf7e61c6c6de84da5ab2aa0f74ed08ef9c563a07e8f1c6f0770480e6",
+      "wetBankM2": 3833,
+      "categorical": {
+        "base": {
+          "falseDry": 23,
+          "surroundedLand": 7,
+          "aovSHA": "c1fb062a7f6c6a1786438eb014ce1919bec5214b9f8917254d8ef0efd2e2dbec"
+        },
+        "medium": {
+          "falseDry": 6,
+          "surroundedLand": 1,
+          "aovSHA": "eb6c9f070c39b44c0ad1e15a79dd6fecc74f10ba85c1d4a94d10d8d9fac06e93"
+        }
+      },
+      "renderMs": {
+        "base": 32.078794996778015,
+        "medium": 55.276685998251196
+      }
+    },
+    {
+      "t": 88.583333333332,
+      "atlasSHA": "ddd315ec230fffc206fafa4579f7ceeaa1b74c8428d847d02ea14cdaeac85b94",
+      "wetBankM2": 3828.75,
+      "categorical": {
+        "base": {
+          "falseDry": 30,
+          "surroundedLand": 5,
+          "aovSHA": "dbb049f0ef76210de684cedd1fd0e3690afc6d6818be63153c97f4bf411fddaa"
+        },
+        "medium": {
+          "falseDry": 7,
+          "surroundedLand": 1,
+          "aovSHA": "0330baf05b7d8ce35e028e19fa702ab09aa9e3d0f032f4795223e291cab26606"
+        }
+      },
+      "renderMs": {
+        "base": 32.339180004782975,
+        "medium": 52.89585900027305
+      }
+    },
+    {
+      "t": 89.24999999999864,
+      "atlasSHA": "94eaaba17511d4096525ff92b84157a4bdbc28bda68b1194351b0f7712e8af0f",
+      "wetBankM2": 3819,
+      "categorical": {
+        "base": {
+          "falseDry": 63,
+          "surroundedLand": 12,
+          "aovSHA": "1a6ffc0ed8481cbe1dbbf7c4e6b7efef78f6993538ba48769dbb6f8f3eb111c7"
+        },
+        "medium": {
+          "falseDry": 7,
+          "surroundedLand": 1,
+          "aovSHA": "d0414aa9ad6514ac6a7f6f010835df8ea7bb5279336141e32805f12941ff2055"
+        }
+      },
+      "renderMs": {
+        "base": 31.062987000041176,
+        "medium": 56.859634998545516
+      }
+    },
+    {
+      "t": 89.91666666666526,
+      "atlasSHA": "dba687555443206188ea161dad88eabdb5b8f9393c04f3c8d35e5f937eb2dc51",
+      "wetBankM2": 3799,
+      "categorical": {
+        "base": {
+          "falseDry": 92,
+          "surroundedLand": 25,
+          "aovSHA": "0cb3704f78cfd37fbe14a1fb5ab023d9d10133a57b23d094931636b8183e9bc1"
+        },
+        "medium": {
+          "falseDry": 2,
+          "surroundedLand": 2,
+          "aovSHA": "98cbfa1a9d8577cb3693bcfd0800b14ef235629ae8e7f885d130909ba9b466ff"
+        }
+      },
+      "renderMs": {
+        "base": 42.51071099861292,
+        "medium": 55.24380100541748
+      }
+    },
+    {
+      "t": 90.5833333333319,
+      "atlasSHA": "0c555c65f8b6d822c1284d1a09b52ddf2154a2703e6857e98e6294f73ec7fd4a",
+      "wetBankM2": 3773,
+      "categorical": {
+        "base": {
+          "falseDry": 118,
+          "surroundedLand": 23,
+          "aovSHA": "95a7447fb9ae6f98de65a31c4138c94f4c7bcd238667597df8adee81aa99985c"
+        },
+        "medium": {
+          "falseDry": 13,
+          "surroundedLand": 3,
+          "aovSHA": "56ab96e4ce341f485e54ae99b4d0d3e0397965d3fab99879d8e97e378930d3cf"
+        }
+      },
+      "renderMs": {
+        "base": 32.06525800487725,
+        "medium": 57.658726000227034
+      }
+    },
+    {
+      "t": 91.24999999999852,
+      "atlasSHA": "5506eca41a50933781d28394b78717b0ec79401dc3ae3dd51fe75704faea50e6",
+      "wetBankM2": 3746,
+      "categorical": {
+        "base": {
+          "falseDry": 104,
+          "surroundedLand": 15,
+          "aovSHA": "8aea7fd2e5d6b2045deea35acf00a6be0e270a9353df52b2cef5fddfa68e31eb"
+        },
+        "medium": {
+          "falseDry": 16,
+          "surroundedLand": 2,
+          "aovSHA": "bc0acd965aecb5024ca6005884ed0807118df983481b389b4a50f7502286c958"
+        }
+      },
+      "renderMs": {
+        "base": 31.88884400151437,
+        "medium": 63.67254700307967
+      }
+    },
+    {
+      "t": 91.91666666666515,
+      "atlasSHA": "5c98e1ac0951952ce9702afe6c2f196b49c0d18102b4593c6d325c6c9590d0fc",
+      "wetBankM2": 3717,
+      "categorical": {
+        "base": {
+          "falseDry": 127,
+          "surroundedLand": 25,
+          "aovSHA": "ad6a8292586156b139cbea98e8ae1fdf7b100300ae48e1289c119e34a2e8a813"
+        },
+        "medium": {
+          "falseDry": 23,
+          "surroundedLand": 7,
+          "aovSHA": "0e9c9a0b28061cfd193ce1410c6e14706b5dfb7a34cb32ba7ff7e9487828c2e1"
+        }
+      },
+      "renderMs": {
+        "base": 34.06147400528425,
+        "medium": 53.22858999716118
+      }
+    },
+    {
+      "t": 92.58333333333178,
+      "atlasSHA": "8e17ec911a54d9e927390b10f461eb9d73d521a0d30cb004b90bfb117d7f452c",
+      "wetBankM2": 3697.5,
+      "categorical": {
+        "base": {
+          "falseDry": 143,
+          "surroundedLand": 19,
+          "aovSHA": "04dcfef37932e23621818062c90b8a64009821482f3723e113abb3b602d38028"
+        },
+        "medium": {
+          "falseDry": 29,
+          "surroundedLand": 8,
+          "aovSHA": "80e339ed868d18542b06ff2889aee57182638e04a48f6334b53bc25c55099ce5"
+        }
+      },
+      "renderMs": {
+        "base": 31.374482001410797,
+        "medium": 53.87834100110922
+      }
+    },
+    {
+      "t": 93.24999999999841,
+      "atlasSHA": "41f54569651378ea9f2e1ec646cab17f68bbf5344703a41001383c1c98146ab1",
+      "wetBankM2": 3668.25,
+      "categorical": {
+        "base": {
+          "falseDry": 163,
+          "surroundedLand": 16,
+          "aovSHA": "243f4c2546aa598ae0f6ad74ceaee2fadd11047456584eee4807bcc374ad3fff"
+        },
+        "medium": {
+          "falseDry": 27,
+          "surroundedLand": 5,
+          "aovSHA": "e3cd471b5a09e87ae6430d88dab7c39bc38a877a206c4083e1b8fc3b9f816c92"
+        }
+      },
+      "renderMs": {
+        "base": 32.56276399770286,
+        "medium": 53.05445799604058
+      }
+    },
+    {
+      "t": 93.91666666666504,
+      "atlasSHA": "cea10a20ac2f116953234faca7235fa46874c0dc0d3823ce8f087812322aefc7",
+      "wetBankM2": 3638.5,
+      "categorical": {
+        "base": {
+          "falseDry": 177,
+          "surroundedLand": 18,
+          "aovSHA": "3f482401c09d2a21fd410c973b6dc8951a843d521b5cc386fac794143a9240db"
+        },
+        "medium": {
+          "falseDry": 30,
+          "surroundedLand": 11,
+          "aovSHA": "e1d6517707179d598f20b2da81d97cf58d9dbc07124ccbf331bafaf3b1cc7887"
+        }
+      },
+      "renderMs": {
+        "base": 33.277540998824406,
+        "medium": 55.47113200009335
+      }
+    },
+    {
+      "t": 94.58333333333167,
+      "atlasSHA": "8896bd23ca5031adc782c2b62dae7a3bf4df13fc2a585ac842488c5fd0ce1778",
+      "wetBankM2": 3611.25,
+      "categorical": {
+        "base": {
+          "falseDry": 173,
+          "surroundedLand": 27,
+          "aovSHA": "9d8cd567bf6bbac948374e29e660ab6ded65a7282dde4c6155c6ddbc0c885e97"
+        },
+        "medium": {
+          "falseDry": 36,
+          "surroundedLand": 16,
+          "aovSHA": "075cb4f9ad44a1070c02af09aa2c761a67c000f90aad88a237f222a90985704e"
+        }
+      },
+      "renderMs": {
+        "base": 30.484151997370645,
+        "medium": 57.23147399839945
+      }
+    },
+    {
+      "t": 95.2499999999983,
+      "atlasSHA": "fc30e4a881f55217905d45fddcf4be107b9c9ccf707ffe62b7f912a4320244fe",
+      "wetBankM2": 3591.75,
+      "categorical": {
+        "base": {
+          "falseDry": 159,
+          "surroundedLand": 26,
+          "aovSHA": "0c27dbdfc8c46ef33b8f2569a6dda65d2e257523d10cde002ff99c5751ef2de4"
+        },
+        "medium": {
+          "falseDry": 44,
+          "surroundedLand": 17,
+          "aovSHA": "5c071ad13e97f835ffe98d293e0b1cba69904d3662e5215954ac98c4916fbc96"
+        }
+      },
+      "renderMs": {
+        "base": 32.30140800587833,
+        "medium": 55.79408899939153
+      }
+    },
+    {
+      "t": 95.91666666666492,
+      "atlasSHA": "f9db1ddcb9646023116826a54b325733e66c14cab54de9a9c98a130086736565",
+      "wetBankM2": 3587.75,
+      "categorical": {
+        "base": {
+          "falseDry": 185,
+          "surroundedLand": 37,
+          "aovSHA": "08600b06b6caa265fa340629286010ff3f75f3ba50a4e2eb175fa063fa408a3b"
+        },
+        "medium": {
+          "falseDry": 45,
+          "surroundedLand": 19,
+          "aovSHA": "1b5a9ab9db36a0fb2253bcb0f4d7178d51a104f6714827803f9deea8aa50de54"
+        }
+      },
+      "renderMs": {
+        "base": 31.29858099418925,
+        "medium": 59.934361997875385
+      }
+    }
+  ],
+  "caseSummary": {
+    "base": {
+      "falseDryTotal": 1789,
+      "falseDryFrameMedian": 25.0,
+      "surroundedLandTotal": 276,
+      "positiveFilmTemporalDropoutEvents": 23,
+      "geometryAOVReadbackMsMedian": 32.016681503591826,
+      "geometryAOVReadbackMsP90": 33.94943300372688,
+      "distinctNativeFloatAOV": 29
+    },
+    "medium": {
+      "falseDryTotal": 387,
+      "falseDryFrameMedian": 8.0,
+      "surroundedLandTotal": 117,
+      "positiveFilmTemporalDropoutEvents": 4,
+      "geometryAOVReadbackMsMedian": 55.63261049974244,
+      "geometryAOVReadbackMsP90": 67.48426400008611,
+      "distinctNativeFloatAOV": 29
+    }
+  },
+  "geometry": {
+    "deepSamplesAcrossSequence": 441590,
+    "deepSampleDiff": 0
+  },
+  "platform": {
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "meshBufferUploadMs": [
+      7.189245996414684,
+      7.587805994262453
+    ],
+    "triangleCounts": [
+      128000,
+      309818
+    ],
+    "timingNote": "1-thread llvmpipe geometry diagnostic readback only; not a beauty or game performance claim. First three warmup frames excluded. Full-shaded matched runs were killed before completion."
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"cybr-water-ocean-lab","private":true,"type":"module","scripts":{"test":"node tests/assets.mjs && node tests/mesh.mjs && node --max-old-space-size=128 tests/runup.mjs","test:extended":"node --max-old-space-size=192 tests/runup.mjs --extended"}}

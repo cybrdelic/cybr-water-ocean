@@ -1,0 +1,156 @@
+{
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "sampledTimeSec": [
+    90.5833333333319,
+    95.91666666666492
+  ],
+  "simSampleSeconds": 0.6666666666666666,
+  "movieFPS": 3,
+  "playbackSpeedRelativeToSimulation": 2,
+  "frameInterpolation": "none",
+  "frames": [
+    {
+      "id": "020",
+      "time": 90.5833333333319,
+      "atlasSHA": "0c555c65f8b6d822c1284d1a09b52ddf2154a2703e6857e98e6294f73ec7fd4a",
+      "wetBankM2": 3773,
+      "pngSHA": [
+        "efc341a0d7f49b860f77fede24f83161eabf7f8645ade99dcaf38e4a82b05e54",
+        "2a9499f2583cc7aab8d69a86bc19ae86589259414721497aaa6a97f155d38888"
+      ],
+      "cropRgbMAE": 0.17092821216278006,
+      "readbackMs": [
+        2104.7634999995353,
+        3466.846269002417
+      ]
+    },
+    {
+      "id": "021",
+      "time": 91.24999999999852,
+      "atlasSHA": "5506eca41a50933781d28394b78717b0ec79401dc3ae3dd51fe75704faea50e6",
+      "wetBankM2": 3746,
+      "pngSHA": [
+        "03ad3268330828782132b9501760a7f10a1d3ebf6a5f71cfdd082ac556ed53ab",
+        "9717562697bbbf2f2878b5ffaa1dc23a08fd84ad183a8b63228c64701ef0daa0"
+      ],
+      "cropRgbMAE": 0.16497942386831277,
+      "readbackMs": [
+        2010.0095449961373,
+        3566.3909790018806
+      ]
+    },
+    {
+      "id": "022",
+      "time": 91.91666666666515,
+      "atlasSHA": "5c98e1ac0951952ce9702afe6c2f196b49c0d18102b4593c6d325c6c9590d0fc",
+      "wetBankM2": 3717,
+      "pngSHA": [
+        "c2ecf973129434995538c1505d8694d3181f7387503a8c5c18bd8f1df6d083e7",
+        "ccad1a17ffbb828604a3f2a3e8c815c734dd2b4e188eecc5ff9deec972080fb5"
+      ],
+      "cropRgbMAE": 0.17598079561042523,
+      "readbackMs": [
+        2005.0545669946587,
+        3456.1094750024495
+      ]
+    },
+    {
+      "id": "023",
+      "time": 92.58333333333178,
+      "atlasSHA": "8e17ec911a54d9e927390b10f461eb9d73d521a0d30cb004b90bfb117d7f452c",
+      "wetBankM2": 3697.5,
+      "pngSHA": [
+        "ffb3aa35c0260fd3e363ba94d883e3e3bb05368f27c8e66c95f10987fddba941",
+        "92160208a9c2e54f9356de3a12e99a9276f21b06c0486e44c0b86ff19d7b78c0"
+      ],
+      "cropRgbMAE": 0.17983996342021033,
+      "readbackMs": [
+        2049.5080889959354,
+        3450.0346669956343
+      ]
+    },
+    {
+      "id": "024",
+      "time": 93.24999999999841,
+      "atlasSHA": "41f54569651378ea9f2e1ec646cab17f68bbf5344703a41001383c1c98146ab1",
+      "wetBankM2": 3668.25,
+      "pngSHA": [
+        "905ec6e819173d00c9e1561656d46eccf9ecced27aa6fc12df3629946ca3b5de",
+        "9547a911b3c5d1a16f0f49016654ba9abd6f5c7aec968e79222a7a6edd4111b6"
+      ],
+      "cropRgbMAE": 0.20167352537722907,
+      "readbackMs": [
+        2041.0580489988206,
+        3434.255717002088
+      ]
+    },
+    {
+      "id": "025",
+      "time": 93.91666666666504,
+      "atlasSHA": "cea10a20ac2f116953234faca7235fa46874c0dc0d3823ce8f087812322aefc7",
+      "wetBankM2": 3638.5,
+      "pngSHA": [
+        "28c434e1cf0150a7e2d610b5b34fc9cdfea66389c5c948ad3b94a388f0b59226",
+        "a8a75997eeea0505f87d83a10d1cbd34fc713900444da49bee1dfd8508af9c77"
+      ],
+      "cropRgbMAE": 0.1994650205761317,
+      "readbackMs": [
+        2049.1841890034266,
+        3290.1069540021126
+      ]
+    },
+    {
+      "id": "026",
+      "time": 94.58333333333167,
+      "atlasSHA": "8896bd23ca5031adc782c2b62dae7a3bf4df13fc2a585ac842488c5fd0ce1778",
+      "wetBankM2": 3611.25,
+      "pngSHA": [
+        "dab01b0f0a657e4a369fc51926f83b9990597f80016ab9d79d11d84f8b93d202",
+        "605c378b2acdb8c02b29ad7d28ecdad4fcc73d618013c1fd64c07fb1ac54d24b"
+      ],
+      "cropRgbMAE": 0.21776406035665294,
+      "readbackMs": [
+        2034.9871379949036,
+        3516.258950003248
+      ]
+    },
+    {
+      "id": "027",
+      "time": 95.2499999999983,
+      "atlasSHA": "fc30e4a881f55217905d45fddcf4be107b9c9ccf707ffe62b7f912a4320244fe",
+      "wetBankM2": 3591.75,
+      "pngSHA": [
+        "478c855c5771e76b6f81fcc7b6d9bbd24ceddd0b742995ba06c54c55e352dcc1",
+        "03e4052c24c328c290cbc49269b28007cb1b8d1ef78e67684563dca88f0f0099"
+      ],
+      "cropRgbMAE": 0.23643347050754457,
+      "readbackMs": [
+        2022.7631980014849,
+        3514.3284289952135
+      ]
+    },
+    {
+      "id": "028",
+      "time": 95.91666666666492,
+      "atlasSHA": "f9db1ddcb9646023116826a54b325733e66c14cab54de9a9c98a130086736565",
+      "wetBankM2": 3587.75,
+      "pngSHA": [
+        "59847e8b92dbc53110463be4746df02372b9de2ee13fafff597c8832ed00297f",
+        "fb9b3097c88ee47b9c55e15af374649c1d9c75e9bf183f9ce6a1417b959f664a"
+      ],
+      "cropRgbMAE": 0.225281207133059,
+      "readbackMs": [
+        2008.1079099982162,
+        3379.801098999451
+      ]
+    }
+  ],
+  "waterMeshTriangles": [
+    128000,
+    309818
+  ],
+  "coldAndWarmReadbackNotHardwareBenchmark": true,
+  "decodedDistinctImageRegions": 9,
+  "durationSeconds": 3.0,
+  "videoSHA256": "d097fb632e72b18ad6293b069998577fef7e41ea618bc32324c57b7834d95e7b"
+}

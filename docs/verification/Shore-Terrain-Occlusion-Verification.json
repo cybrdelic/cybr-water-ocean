@@ -1,0 +1,58 @@
+{
+  "render": {
+    "src": {
+      "state": "cybr-runup-capture-atlas-v1",
+      "time": 87.24999999999875,
+      "sha256": "a6a8326742599394c186b60041c54a1a48a2b5bdd6317fb92529dcd3e2ac624e",
+      "bytes": 4448256,
+      "receipt": {
+        "nx": 320,
+        "nz": 204,
+        "dx": 0.25,
+        "dz": 1,
+        "substeps": 4225,
+        "peakCFL": 0.4000000000000001,
+        "minH": 0,
+        "mass": 14870.436304376492,
+        "integratedInflow": 917.7575384260749,
+        "roundoff": 0,
+        "massClosure": 3.9608494262211025e-10,
+        "onLandWetAreaM2": 3835.25,
+        "currentWetAreaM2": 8935.25,
+        "currentReachM": 41.625,
+        "wettedLandMaxDepthM": 0.7247843524071944,
+        "wettedLandMaxSpeed": 4.6479659234034525,
+        "wettedLandMaxAlongshoreSpeed": 2.7474586543893342,
+        "surfaceRMSChangeM": 0.30433187945052714
+      },
+      "soil": {
+        "wetAreaM2": 3835.25,
+        "dampExposedAreaM2": 191.5,
+        "meanExposedSaturation": 0.8477123133463815,
+        "minExposedSaturation": 0.4135623830359643,
+        "maxExposedSaturation": 0.9972260766750238
+      },
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    "resolution": [
+      480,
+      270
+    ],
+    "method": "Original GLES. No multisample pbuffer; A/B same sampling."
+  },
+  "priorControlColorMAE": 3.5064789094650206,
+  "oldLandShowingDespiteWetWaterSamples": 558,
+  "newVisibleWaterOfSamePixels": 558,
+  "waterShiftWholeFramePixels": 2620,
+  "groundHeightMedianErrorOldM": 0.26459920474299303,
+  "groundHeightMaxErrorOldM": 0.32344353540435744,
+  "groundHeightMaxErrorNewM": 0.0009700230896418915,
+  "sampleNewClearanceRangeM": [
+    0.012318209507508726,
+    0.09110464810714847
+  ],
+  "meanGreenDeltaInSpuriousDarkROI": 73.90860215053763,
+  "deepFloatCheckPixels": 358,
+  "deepFloatDifferent": 0,
+  "materialsAndWaterUnchanged": true
+}

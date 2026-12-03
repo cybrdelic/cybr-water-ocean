@@ -1,0 +1,21 @@
+{
+  "assets": "Three decompressed sky hashes and the microtexture hash matched the original author's verified GitHub Pages blobs.",
+  "mesh": {
+    "mediumTotalTriangles": 309818,
+    "mediumRetainedOriginalTriangles": 107964,
+    "lightTotalTriangles": 207578,
+    "lightRetainedOriginalTriangles": 110630,
+    "newHangingEdges": 0
+  },
+  "solver": {
+    "shortRegressionPassed": true,
+    "minDepthM": 0,
+    "maxMassResidualM3": 4.2166448110947385e-10,
+    "checks": ["curved and open lake at rest", "known lateral wave travel", "nonnegative depth", "exact-mask mass closure"]
+  },
+  "browser": {
+    "cloudCPU": "Chromium / SwiftShader",
+    "result": "Browser process crashed at page loading; end-to-end standalone startup and Three.js route not accepted on this runtime."
+  },
+  "media": "Original CYBR GLSL rendered in CPU Mesa GLES; exact paired states. These are prior verified shader captures, not evidence of standalone browser startup."
+}
